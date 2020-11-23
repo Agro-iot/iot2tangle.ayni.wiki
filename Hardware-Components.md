@@ -14,6 +14,7 @@ It is a combined digital, humidity, pressure, and temperature sensor based on pr
 ![BME280 Bosh](https://user-images.githubusercontent.com/51343893/99930115-25fb8f00-2d0d-11eb-9b64-1635558be113.png)
 
 # High Sensitivity Water Level
-It is designed for water detection, which can be widely used in sensing the rainfall, water level, even the liquate leakage. The brick is mainly comprised of three parts: An Electronic brick connector, a 1 MΩ resistor, and several lines of bare conducting wires.
+It is designed for water detection, which can be widely used in sensing the rainfall, water level, even the liquate leakage. The brick is mainly comprised of three parts: An Electronic brick connector, a 1 MΩ resistor, and several lines of bare conducting wires. For more details, [Water Level Sensor.pdf](https://github.com/Agro-iot/iot2tangle.ayni/files/5581144/Water.Level.Sensor.pdf)
 
-![Water Level](https://user-images.githubusercontent.com/51343893/99930173-59d6b480-2d0d-11eb-8c38-a36e1728a233.jpg)
+
+![Water Sensor](https://user-images.githubusercontent.com/51343893/99930280-b508a700-2d0d-11eb-8ab5-653c958630f1.png)
