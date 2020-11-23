@@ -13,13 +13,13 @@
 # D. Connect the Circuits
 * [Oxinode Circuit Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Circuit-Diagram)
 # E. Set up development environment
-1. Set up Virtual Machine for Ayni Server 
-2. Ubuntu Server 20.04 LTS. 
-3. Install IOTA Hornet
-4. Install Keepy along side IOTA Hornet
-5. Install Stream-Gateway-HTTP
+1. [Download Ubuntu Server 20.04 LTS](https://ubuntu.com/download/server)
+2. [Set up Virtual Machine for Ayni Server](https://www.howtogeek.com/196060/beginner-geek-how-to-create-and-use-virtual-machines/)
+3. [Install IOTA Hornet](https://docs.iota.org/docs/hornet/1.1/tutorials/install-hornet/)
+4. [Install Keepy along side IOTA Hornet](https://github.com/iot2tangle/Keepy)
+5. [Install Stream-Gateway-HTTP](https://github.com/iot2tangle/Streams-http-gateway)
 6. Install Ayni Web Application
-7. Install ESP32 Repositories and IoTSensor Stack
+7. Install Ayni version I2TSensor Stack
 8. Setup the Ayni Client (Streams-Subscriber) for remote reading from the tangle.
 # F. Turn on the components
 1. Start Stream-Gateway 
