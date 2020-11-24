@@ -1,9 +1,3 @@
-# Raspberry Pi 3B+
-The Raspberry Pi 3 Model B+ is the latest product in the Raspberry Pi 3 range, boasting a 64-bit quad core processor running at 1.4GHz, dual-band 2.4GHz
-and 5GHz wireless LAN, Bluetooth 4.2/BLE, and Ethernet. For more details, [Raspberry Pi 3B+](https://static.raspberrypi.org/files/product-briefs/Raspberry-Pi-Model-Bplus-Product-Brief.pdf)
-
-![Raspberry Pi 3B+](https://user-images.githubusercontent.com/51343893/99930549-ac64a080-2d0e-11eb-9965-35594ad9594e.png)
-
 # ESP32
 It is the most integrated solution for Wi-Fi + Bluetooth applications in the industry with less than 10 external components. ESP32 integrates the antenna switch, RF balun, power amplifier, low noise receiver amplifier, filters and power management modules. As such, the entire solution occupies minimal Printed Circuit Board (PCB) area. For more details, [ESP32 Data Sheet.pdf](https://cdn.sparkfun.com/datasheets/IoT/esp32_datasheet_en.pdf)
 
