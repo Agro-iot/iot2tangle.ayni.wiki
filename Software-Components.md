@@ -1,4 +1,4 @@
-Here the list of software components to replicate our Ayni Solution
+Here the list of software components to replicate our Ayni Solution:
 * [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api)
 * [Ayni ESP32 HTTP SENDER](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender)
 * [Keepy](https://github.com/iot2tangle/Keepy)
