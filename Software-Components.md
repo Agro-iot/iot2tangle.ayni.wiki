@@ -1,5 +1,5 @@
-* Ayni API
-* Ayni ESP32 HTTP SENDER
-* IOTA Hornet
-* IOT2Tangle Stream HTTP Gateway
-* IOT2Tangle Streams Subscriber
+* [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api)
+* [Ayni ESP32 HTTP SENDER](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender)
+* [IOTA Hornet](https://docs.iota.org/docs/hornet/1.1/overview)
+* [IOT2Tangle Stream HTTP Gateway](https://github.com/iot2tangle/Streams-http-gateway)
+* [IOT2Tangle Streams Subscriber](https://github.com/iot2tangle/Example-streams-subscriber)
