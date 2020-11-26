@@ -14,3 +14,5 @@ Finally, the QR Code feature will add the HASH from the tangle and the message s
 
 Finally the customer is able to verity the label information directly from the tangle.
 ![image](https://user-images.githubusercontent.com/53459292/100395562-70338780-300f-11eb-9219-ade9feb83271.png)
+
+Feel free to stop by http://ayni.burgeons.ca:8000 and test out the User Interface. For the API you can check it at  http://ayni.burgeons.ca:4444
