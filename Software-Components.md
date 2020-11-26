@@ -1,4 +1,4 @@
-As shown in the [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Architecture-Diagram) software components to replicate our Ayni Solution:
+As shown in the [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Architecture-Diagram), here the detailed list of software components to replicate our Ayni Solution:
 
 ## Ayni API
 The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
