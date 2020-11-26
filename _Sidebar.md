@@ -3,6 +3,7 @@
 * [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Circuit-Diagram)
 * [Hardware Components](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Hardware-Components)
 * [Software Components](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Software-Components)
+* [Hornet's Grafana Dashboard](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Hornet's-Grafana-Dashboard)
 * [Ayni Web Application](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni-Web-Application)
 * [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni2Tangle-API)
 * [Implementation Plan](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Implementation-Plan)
