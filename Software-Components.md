@@ -1,4 +1,4 @@
-Here the list of software components to replicate our Ayni Solution:
+As shown in the [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Architecture-Diagram) software components to replicate our Ayni Solution:
 
 ## Ayni API
 The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
@@ -17,7 +17,7 @@ IOTA networks consist of interconnected nodes that run the same node software. T
 [Hornet](https://docs.iota.org/docs/hornet/1.1/overview) is a lightweight alternative to the IRI node software. The main advantage of Hornet is that it compiles to native code and does not need a Java Virtual Machine. These features significantly increase performance, and make it easier to install and run on small devices.
 
 ## Grafana
-Here the [queries to create the dashboards](https://github.com/Agro-iot/iot2tangle.ayni/blob/main/Dashboards/README.md) using SQLJSON.
+This is the system that createsHere the [queries to create the dashboards](https://github.com/Agro-iot/iot2tangle.ayni/blob/main/Dashboards/README.md) using SQLJSON.
 
 ## IOT2Tangle Stream HTTP Gateway
 [Streams HTTP Gateway](https://github.com/iot2tangle/Streams-http-gateway) is responsible of signing and routing the data to the tangle.
