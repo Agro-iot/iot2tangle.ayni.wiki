@@ -1,13 +1,28 @@
 Here the list of software components to replicate our Ayni Solution:
-# [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api)
-# [Ayni ESP32 HTTP SENDER](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender)
-# [Keepy](https://github.com/iot2tangle/Keepy)
-# [IOTA Hornet](https://docs.iota.org/docs/hornet/1.1/overview)
-# Grafana
-Queries used to create the dashboards
-* Soil Humidity
-* Air Humidity
-* Temperature
-* Water Pump Status
-# [IOT2Tangle Stream HTTP Gateway](https://github.com/iot2tangle/Streams-http-gateway)
-# [IOT2Tangle Streams Subscriber](https://github.com/iot2tangle/Example-streams-subscriber)
+
+## Ayni API
+The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
+
+## Ayni ESP32 HTTP SENDER
+[Ayni ESP32](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender) is our own version of I2T Stack ESP32 [http-sender](https://github.com/iot2tangle/ESP32/tree/main/http-sender) compatible with the sensors we developed.
+
+## Ayni User Interface
+
+
+## Keepy
+[Keepy](https://github.com/iot2tangle/Keepy) is a small Nodejs application that sits in front of the Streams Gateway to receive sensors' data and return it on demand. It basically mounts an endpoint you can POST data to. The data is stored on Streams and a local Database that keeps an association between each data set and the Streams channel id containing it. You can query Keepy for a certain number of datasets (i.e. the last one) on a given channel and get an immediate response from the local database, including the datasets requested and their channel ids. This way you get fast read times and the ability to validate the data integrity against the Tangle.
+
+## IOTA Hornet
+IOTA networks consist of interconnected nodes that run the same node software. This software gives nodes read/write access to the Tangle, allows them to validate transactions, and allows them to store transactions in their local ledgers.
+
+[Hornet](https://docs.iota.org/docs/hornet/1.1/overview) is a lightweight alternative to the IRI node software. The main advantage of Hornet is that it compiles to native code and does not need a Java Virtual Machine. These features significantly increase performance, and make it easier to install and run on small devices.
+
+## Grafana
+Here the [queries to create the dashboards](https://github.com/Agro-iot/iot2tangle.ayni/blob/main/Dashboards/README.md) using SQLJSON.
+
+## IOT2Tangle Stream HTTP Gateway
+[Streams HTTP Gateway](https://github.com/iot2tangle/Streams-http-gateway) is responsible of signing and routing the data to the tangle.
+
+## IOT2Tangle Streams Subscriber
+The [Streams Subscriber](https://github.com/iot2tangle/Example-streams-subscriber) allows third parties to subscribe to sensor streams by given Channel IDs.
+
