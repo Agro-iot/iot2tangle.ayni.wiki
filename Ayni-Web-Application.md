@@ -6,7 +6,7 @@ The [Ayni Web Application](https://github.com/Agro-iot/iot2tangle.ayni/tree/main
 
 Then confirms the data to sign it in the tangle. The [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) will send the message to the tangle and return a HASH.
 
-Finally, the QR Code feature will add the HASH from the tangle and the message sent to the tangle with the average values to create a QR Code that can be used for Package Lableing.
+Then the QR Code feature will add the HASH from the tangle and the message sent to the tangle with the average values to create a QR Code that can be used for Package Lableing.
 
 ![image](https://user-images.githubusercontent.com/53459292/100395388-b9cfa280-300e-11eb-9b05-da163b236e72.png)
 
