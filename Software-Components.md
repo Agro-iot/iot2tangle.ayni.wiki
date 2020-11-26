@@ -7,8 +7,7 @@ The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) s
 [Ayni ESP32](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender) is our own version of I2T Stack ESP32 [http-sender](https://github.com/iot2tangle/ESP32/tree/main/http-sender) compatible with the sensors we developed.
 
 ## Ayni User Interface
-
-
+The front end of [Any System](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) to show Grafana's Dashboards and sumarize data that will be printed on la QoR code
 ## Keepy
 [Keepy](https://github.com/iot2tangle/Keepy) is a small Nodejs application that sits in front of the Streams Gateway to receive sensors' data and return it on demand. It basically mounts an endpoint you can POST data to. The data is stored on Streams and a local Database that keeps an association between each data set and the Streams channel id containing it. You can query Keepy for a certain number of datasets (i.e. the last one) on a given channel and get an immediate response from the local database, including the datasets requested and their channel ids. This way you get fast read times and the ability to validate the data integrity against the Tangle.
 
