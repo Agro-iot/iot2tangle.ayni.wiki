@@ -1,9 +1,16 @@
 The [Ayni Web Application](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows the tarmer to add the parameters of Planting, Harvesting Dates, the Seed, Growth Medium, and Location details to calculate the average production values of Soil Humidity, Air Humidity, Temperature, and Pressure.
 
-![image](https://user-images.githubusercontent.com/53459292/100395155-d3241f00-300d-11eb-9529-a19aa6a137cb.png)
+![image](https://user-images.githubusercontent.com/53459292/100395475-116e0e00-300f-11eb-8e61-b1424428940f.png)
+
+![image](https://user-images.githubusercontent.com/53459292/100395482-1a5edf80-300f-11eb-907f-90ce39b58281.png)
 
 Then confirms the data to sign it in the tangle. The [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) will send the message to the tangle and return a HASH.
 
 Finally, the QR Code feature will add the HASH from the tangle and the message sent to the tangle with the average values to create a QR Code that can be used for Package Lableing.
 
-![image](https://user-images.githubusercontent.com/53459292/100395162-e0410e00-300d-11eb-8ad5-382599df0515.png)
+![image](https://user-images.githubusercontent.com/53459292/100395388-b9cfa280-300e-11eb-9b05-da163b236e72.png)
+
+![image](https://user-images.githubusercontent.com/53459292/100395503-319dcd00-300f-11eb-94b4-cfeac529e0a3.png)
+
+Finally the customer is able to verity the label information directly from the tangle.
+![image](https://user-images.githubusercontent.com/53459292/100395562-70338780-300f-11eb-9219-ade9feb83271.png)
