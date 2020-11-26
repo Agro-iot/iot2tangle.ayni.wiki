@@ -17,12 +17,12 @@
 3. [Install IOTA Hornet](https://docs.iota.org/docs/hornet/1.1/tutorials/install-hornet/)
 4. [Install Keepy along side IOTA Hornet](https://github.com/iot2tangle/Keepy)
 5. [Install Stream-Gateway-HTTP](https://github.com/iot2tangle/Streams-http-gateway)
-6. Install Ayni Web Application
-7. Install Ayni version I2TSensor Stack
-8. Setup the Ayni Client (Streams-Subscriber) for remote reading from the tangle.
+6. [Install Ayni version I2TSensor Stack](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender)
+7. Setup the Ayni Client (Streams-Subscriber) for remote reading from the tangle.
+8. [Install Ayni User Interface](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui)
+
 # F. Turn on the components
-1. Start Stream-Gateway 
-2. Start Keepy
-3. Start Oxinode
-4. Start IOTA Hornet
-5. Start Ayni Web Application
+1. [Start Stream-Gateway](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender#start-the-streams-server)
+2. [Start Keepy](https://github.com/iot2tangle/Keepy#keepy-installation)
+3. [Start Ayni IoT Stack](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender#4-compile-and-download-the-firmware)
+4. [Start Ayni User Interface](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui)
