@@ -1,4 +1,4 @@
-The [Ayni Web Application](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows the tarmer to add the parameters of Planting, Harvesting Dates, the Seed, Growth Medium, and Location details to calculate the average production values of Soil Humidity, Air Humidity, Temperature, and Pressure.
+The [Ayni Web Application](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows the farmer to add the parameters of Planting, Harvesting Dates, the Seed, Growth Medium, and Location details to calculate the average production values of Soil Humidity, Air Humidity, Temperature, and Pressure.
 
 ![image](https://user-images.githubusercontent.com/53459292/100395475-116e0e00-300f-11eb-8e61-b1424428940f.png)
 
