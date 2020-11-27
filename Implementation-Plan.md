@@ -26,4 +26,4 @@
 1. [Start Stream-Gateway](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender#start-the-streams-server)
 2. [Start Keepy](https://github.com/iot2tangle/Keepy#keepy-installation)
 3. [Start Ayni IoT Stack](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender#4-compile-and-download-the-firmware)
-4. [Start Ayni User Interface](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui)
+4. [Start Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui)
