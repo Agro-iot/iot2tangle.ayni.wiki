@@ -4,7 +4,7 @@ As shown in the [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.ay
 The [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni-App) allows farmers to **consolidate production data** in the **IOTA tangle** to generate **QR certificate labels** that can be attached to the product package. 
 
 ## Ayni2Tangle API
-The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
+When the option **Generate QR** is selected, the [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) kicks in to sign the average of the listed parameters in the tangle. A unique Hash is created, and the sent to Ayni App; from this moment, the production data is immutable and verifiable. Then, the hash is returned to Ayni App and added to a URL that will be part of the QR certificate.
 
 ## Ayni ESP32 http sender
 [Ayni ESP32](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender) is our own version of I2T Stack ESP32 [http-sender](https://github.com/iot2tangle/ESP32/tree/main/http-sender) compatible with the sensors we developed.
