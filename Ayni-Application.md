@@ -1,8 +1,12 @@
-The [Ayni Web Application](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows the farmer to add the parameters of Planting, Harvesting Dates, the Seed, Growth Medium, and Location details to calculate the average production values of Soil Humidity, Air Humidity, Temperature, and Pressure.
+The [Ayni Application](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows farmers to consolidate production data in the tangle and generate a QoR certificate label that can be attached to the product package. The farmer has to select parameters of planting and harvesting dates, seed type, growth medium, and location. 
 
 ![image](https://user-images.githubusercontent.com/53459292/100395475-116e0e00-300f-11eb-8e61-b1424428940f.png)
 
+Then, the system will calculate the average production values of soil humidity, air humidity, temperature, and pressure; allowing the farmer to print out the QoR code. When this option is selected, 
+
 ![image](https://user-images.githubusercontent.com/53459292/100395482-1a5edf80-300f-11eb-907f-90ce39b58281.png)
+
+
 
 Then confirms the data to sign it in the tangle. The [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) will send the message to the tangle and return a HASH.
 
