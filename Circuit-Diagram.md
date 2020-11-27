@@ -1,4 +1,4 @@
-![Circuit Diagram](https://user-images.githubusercontent.com/51343893/100416715-5bb9b400-303c-11eb-9a7b-246f2d345d94.png)
+![Circuit Diagram](https://user-images.githubusercontent.com/51343893/100416889-cf5bc100-303c-11eb-8af2-a9fab8f9f515.png)
 
 # ESP32
 * ESP32 GPIO33 to SDA on BME280
@@ -13,16 +13,14 @@
 * ESP32 GPIO4 to Signal on Relay
 * ESP32 GND to Switch
 
+# DC 5V Power Source
+* DC 5V + to Centre Screw Relay
+* DC 5V - to Water Pump
+
 # Relay
-* Relay Screw2 to Pin 3 on PT4056
-* Relay Screw1 to VIN Water Pump
+* Right Screw of Relay to Water Pump
 
-# PT4056 Right Side of Diagram
-* PT4056 Pin 4 to VIN of Power Source
-* PT4056 Pin 5 to GND of Power Source
-* PT4056 Pin 6 to GND of Water Pump
-
-# PT4056 Left Side of Diagram
+# PT4056
 * PT4056 Pin 3 to ESP32 5.0V
 * PT4056 Pin 4 to VIN of Power Source
 * PT4056 Pin 5 to GND of Power Source
