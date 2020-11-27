@@ -74,4 +74,4 @@ ORDER BY tt.id ASC
 ```
 The Dashboards will look as follow:
 
-![Hornet Grafana Sensor Dashboard](https://user-images.githubusercontent.com/51343893/100385381-a9540380-2fdf-11eb-9202-0956b0fdfb78.png)
+![Sensor Dashboard](https://user-images.githubusercontent.com/51343893/100407670-46d22600-3026-11eb-8f33-5f853eecdba2.png)
