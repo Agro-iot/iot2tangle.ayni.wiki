@@ -1,9 +1,9 @@
 As shown in the [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Architecture-Diagram), here the detailed list of software components to replicate our Ayni Solution:
 
-## Ayni User Interface
+## Ayni App
 The front end of [Any System](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) to show Grafana's Dashboards and sumarize data that will be printed on la QoR code
 
-## Ayni API
+## Ayni2Tangle API
 The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
 
 ## Ayni ESP32 HTTP SENDER
