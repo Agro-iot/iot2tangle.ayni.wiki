@@ -16,7 +16,7 @@ It is a combined digital, humidity, pressure, and temperature sensor based on pr
 # PT4056
 The TP4056 is a complete constant-current/constant-voltage linear charger for single cell lithium-ion batteries. Its SOP package and low external component count make the TP4056 ideally suited for portable applications. Furthermore, the TP4056 can work within USB and wall adapter. For more details, [PT4056 Data Sheet.pdf](https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf)
 
-![PT4056]()
+![PT4056](https://user-images.githubusercontent.com/51343893/100413401-7a1bb180-3034-11eb-9479-d135016c8de9.png)
 
 # Relay
 
