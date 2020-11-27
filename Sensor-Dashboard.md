@@ -3,7 +3,7 @@
 1. First set up a connection to [Keepy DB](https://github.com/iot2tangle/Keepy). This option is under Settings > Data Sources.
 ![New Data Source](https://user-images.githubusercontent.com/51343893/100308710-43776580-2f66-11eb-9f80-f84a177a8ca0.png)
 
-2. Create a new Dashboard and add a new panel to it.
+2. Create a new Dashboard, and add a new panel to it. Go to Manage and click New Dashboard.
 ![New Dashboard](https://user-images.githubusercontent.com/51343893/100408051-47b78780-3027-11eb-8d0f-043c4e8f137f.png)
 
 3. Select Keepy as your Data source for the new Panel and use the query editor to adjust the SQL sentence.
