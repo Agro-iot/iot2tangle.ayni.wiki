@@ -1,4 +1,4 @@
-The [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows farmers to **consolidate production data** in the **IOTA tangle** and generate **QR certificate labels** that can be attached to the product package. 
+The [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui) allows farmers to **consolidate production data** in the **IOTA tangle** to generate **QR certificate labels** that can be attached to the product package. 
 
 ## 1. Selecting timeframe and characteristics.
 the farmer has to select the parameters of planting and harvesting dates, seed type, growth medium, and location. 
