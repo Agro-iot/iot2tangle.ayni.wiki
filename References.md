@@ -1,3 +1,4 @@
+The following are relevant sources that influenced the design and vision of the project:
 * [Third Industrial Revolution By Jeremy Rifkin](https://www.youtube.com/watch?v=QX3M8Ka9vUA)
 * [Aqua Pioneers](http://aquapioneers.io/education/)
 * [On the Grow](https://www.youtube.com/channel/UCcqnIHnK-75WdpaVPQOUxtw)
