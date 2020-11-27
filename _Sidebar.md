@@ -5,6 +5,6 @@
 * [Software Components](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Software-Components)
 * [Implementation Plan](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Implementation-Plan)
 * [Sensor Dashboard](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Hornet's-Grafana-Dashboard)
-* [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni-Web-Application)
+* [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni-App)
 * [Skills Learned](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Skills-Learned)
 * [References](https://github.com/Agro-iot/iot2tangle.ayni/wiki/References)
