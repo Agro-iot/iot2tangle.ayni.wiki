@@ -15,10 +15,10 @@
 
 # DC 5V Power Source
 * DC 5V + to Centre Screw Relay
-* DC 5V - to Water Pump
+* DC 5V - to GND of  Water Pump
 
 # Relay
-* Right Screw of Relay to Water Pump
+* Right Screw of Relay to VIN of Water Pump
 
 # PT4056
 * PT4056 Pin 3 to ESP32 5.0V
