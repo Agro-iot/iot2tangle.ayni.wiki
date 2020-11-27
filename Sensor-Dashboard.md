@@ -1,13 +1,15 @@
 # Using Hornet's Grafana and Keepy to build a Sensor Dashboard
 
-1. First set up a connection to [Keepy DB](https://github.com/iot2tangle/Keepy). This option is under Settings > Data Sources
+1. First set up a connection to [Keepy DB](https://github.com/iot2tangle/Keepy). This option is under Settings > Data Sources.
+![New Data Source](https://user-images.githubusercontent.com/51343893/100308710-43776580-2f66-11eb-9f80-f84a177a8ca0.png)
 
-![image](https://user-images.githubusercontent.com/51343893/100308710-43776580-2f66-11eb-9f80-f84a177a8ca0.png)
+2. Create a new Dashboard and add a new panel to it.
+![New Dashboard](https://user-images.githubusercontent.com/51343893/100408051-47b78780-3027-11eb-8d0f-043c4e8f137f.png)
 
-2. Create a new Dashboard and add a new pannel to it. 
-3. Select Keepy as your Data source for the new Panel.
-4. Use the query editor to adjust the SQL sentence.
-5. You can adjust the following queries to build new panels for your sensors. Keep in mind the JSON Structure. Here some usefull tools:
+3. Select Keepy as your Data source for the new Panel and use the query editor to adjust the SQL sentence.
+![Query Editor](https://user-images.githubusercontent.com/51343893/100408109-6f0e5480-3027-11eb-83b0-5863db72e4e4.png)
+
+4. You can adjust the following queries to build new panels for your sensors. Keep in mind the JSON Structure. Here some usefull tools:
 * [JSON Parser](https://jsonformatter.org/json-parser)
 * [JSON Intro](https://www.w3schools.com/js/js_json_intro.asp)
 
