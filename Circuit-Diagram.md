@@ -1,4 +1,4 @@
-![Circuit Diagram](https://user-images.githubusercontent.com/51343893/100414927-2ad78000-3038-11eb-923e-26333d42a1fa.png)
+![Circuit Diagram](https://user-images.githubusercontent.com/51343893/100415560-af76ce00-3039-11eb-84a0-f0cacb5d0112.png)
 
 # ESP32
 * ESP32 GPIO33 to SDA on BME280
