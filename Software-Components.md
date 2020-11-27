@@ -6,7 +6,7 @@ The front end of [Any System](https://github.com/Agro-iot/iot2tangle.ayni/tree/m
 ## Ayni2Tangle API
 The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
 
-## Ayni ESP32 HTTP SENDER
+## Ayni ESP32 http sender
 [Ayni ESP32](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender) is our own version of I2T Stack ESP32 [http-sender](https://github.com/iot2tangle/ESP32/tree/main/http-sender) compatible with the sensors we developed.
 
 ## Keepy
