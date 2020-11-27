@@ -13,8 +13,16 @@ It is a combined digital, humidity, pressure, and temperature sensor based on pr
 
 ![BME280 Bosh](https://user-images.githubusercontent.com/51343893/99930115-25fb8f00-2d0d-11eb-9b64-1635558be113.png)
 
-# High Sensitivity Water Level
-It is designed for water detection, which can be widely used in sensing the rainfall, water level, even the liquate leakage. The brick is mainly comprised of three parts: An Electronic brick connector, a 1 MΩ resistor, and several lines of bare conducting wires. For more details, [Water Level Sensor.pdf](https://github.com/Agro-iot/iot2tangle.ayni/files/5581144/Water.Level.Sensor.pdf)
+# PT4056
+The TP4056 is a complete constant-current/constant-voltage linear charger for single cell lithium-ion batteries. Its SOP package and low external component count make the TP4056 ideally suited for portable applications. Furthermore, the TP4056 can work within USB and wall adapter. For more details, [PT4056 Data Sheet.pdf](https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf)
 
+![PT4056]()
 
-![Water Sensor](https://user-images.githubusercontent.com/51343893/99930280-b508a700-2d0d-11eb-8ab5-653c958630f1.png)
+# Relay
+
+![Relay](https://user-images.githubusercontent.com/51343893/100413467-a800f600-3034-11eb-83f7-eb97d2d7cd1d.png)
+
+This is a simple single-channel relay module. Connect power and then switch the relay on by applying a low signal to the "IN" pin.
+The module has three screw terminal connections connected to the relay that include common, normally open (N.O.), and normally closed (N.C.).
+This module doesn't include any mounting holes. Some mounting options would be to 3D print an enclosure for the module or to hot glue the bottom of the module or zip-tie it to a non-conductive surface. [Relay Data Sheet](https://ucbce2b564be47a03e7c4f871620.dl.dropboxusercontent.com/cd/0/inline2/BD-oyr8CF4OsJd8UjWm-pE-YekWDWMgGrYigKUS4AxtPmAL2q86XIomb1J51g1mJN3OR1iF3tuDc89dzrK557o1kuNOk5_Vx3yKnKy5IED2HRG8W6Z4tC6ojL1FN_rbQVUSRBy2HhdXAG8KxCxe5wzuW4IMea8rChg8QlZT4gxPVjgfM7Yc5yxx8KOBkBylAvaO0vLe9Fc-_UUFNAPzyLziaSF29RXJYYl--Oh-XSdXfsSynhEJrdhIBDvaGyH19992lOJ8lDDIHymsFP0UW86T2LhcAjJ-Q66FtmskLltvIxTNS5gwUcTdFf8TKIQg9lnkdD-Q08eUTBtnriM3YI2Qb/file)
+
