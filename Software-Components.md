@@ -1,7 +1,7 @@
 As shown in the [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Architecture-Diagram), here the detailed list of software components to replicate our Ayni Solution:
 
 ## Ayni App
-The [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni-App) allows farmers to consolidate production data in the IOTA tangle to generate QR certificate labels that can be attached to the product package.
+The [Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/wiki/Ayni-App) allows farmers to **consolidate production data** in the **IOTA tangle** to generate **QR certificate labels** that can be attached to the product package. 
 
 ## Ayni2Tangle API
 The [Ayni API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) signs the average production data in the tangle, and get the URL (HASH) that will be part of the QoR Code.
