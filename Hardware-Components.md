@@ -25,3 +25,8 @@ This module doesn't include any mounting holes. Some mounting options would be t
 
 ![Relay](https://user-images.githubusercontent.com/51343893/100414674-7dfd0300-3037-11eb-8603-9c07578aea51.png)
 
+# Battery 1000mAh 3.7V
+Rechargeable high volume Lithium-ion Battery, high capability, lightweight,Low internal resistance with safety performance, and discharge performance. Long cycle time. For more details, [Battery Data Sheet](https://www.sparkfun.com/datasheets/Batteries/UnionBattery-1000mAh.pdf)
+![Battery](https://user-images.githubusercontent.com/51343893/100417181-88220000-303d-11eb-8a16-825598a832da.png)
+
+
