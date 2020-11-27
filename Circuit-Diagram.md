@@ -14,6 +14,15 @@
 # Relay
 * Relay Screw2 to Pin 3 on PT4056
 * Relay Screw1 to VIN Water Pump
+
+# PT4056 Right Side of Diagram
 * PT4056 Pin 4 to VIN of Power Source
 * PT4056 Pin 5 to GND of Power Source
 * PT4056 Pin 6 to GND of Water Pump
+
+# PT4056 Left Side of Diagram
+* PT4056 Pin 4
+* PT4056 Pin 4
+* PT4056 Pin 4
+* PT4056 Pin 4
+
