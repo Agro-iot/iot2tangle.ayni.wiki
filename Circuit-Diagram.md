@@ -22,6 +22,6 @@
 
 # PT4056
 * PT4056 Pin 3 to ESP32 5.0V
-* PT4056 Pin 4 to VIN of Power Source
-* PT4056 Pin 5 to GND of Power Source
+* PT4056 Pin 4 to VIN of Battery
+* PT4056 Pin 5 to GND of Battery
 * PT4056 Pin 6 to Switch
