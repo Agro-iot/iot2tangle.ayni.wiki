@@ -23,7 +23,7 @@
 6. [Install Ayni version I2TSensor Stack](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender)
 7. Setup the Ayni Client (Streams-Subscriber) for remote reading from the tangle.
 8. [Install Ayni App](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_ui)
-9. [Install Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api)
+9. [Install Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_api)
 
 # F. Turn on the components
 1. [Start Stream-Gateway](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender#start-the-streams-server)
