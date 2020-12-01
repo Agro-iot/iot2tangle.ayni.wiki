@@ -10,7 +10,7 @@ The system will calculate the average production values of **soil humidity**, **
 
 ![image](https://user-images.githubusercontent.com/53459292/100395482-1a5edf80-300f-11eb-907f-90ce39b58281.png)
 
-When the option **Generate QR** is selected, the [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni-api) kicks in to sign the average of the listed parameters in the tangle. A unique Hash is created, and the sent to Ayni App; from this moment, the production data is immutable and verifiable. Then, the hash is returned to Ayni App and added to a URL that will be part of the QR certificate.
+When the option **Generate QR** is selected, the [Ayni2Tangle API](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/ayni_api) kicks in to sign the average of the listed parameters in the tangle. A unique Hash is created, and the sent to Ayni App; from this moment, the production data is immutable and verifiable. Then, the hash is returned to Ayni App and added to a URL that will be part of the QR certificate.
 
 ![image](https://user-images.githubusercontent.com/53459292/100395388-b9cfa280-300e-11eb-9b05-da163b236e72.png)
 
