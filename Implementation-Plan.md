@@ -18,7 +18,7 @@
 1. [Download Ubuntu Server 20.04 LTS](https://ubuntu.com/download/server)
 2. [Set up Virtual Machine for Ayni Server](https://www.howtogeek.com/196060/beginner-geek-how-to-create-and-use-virtual-machines/)
 3. [Install IOTA Hornet](https://docs.iota.org/docs/hornet/1.1/tutorials/install-hornet/)
-4. [Install Keepy](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/keepy-main)
+4. [Install Keepy with Timestamps](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/keepy-main)
 5. [Install Stream-Gateway-HTTP](https://github.com/iot2tangle/Streams-http-gateway)
 6. [Install Ayni version I2TSensor Stack](https://github.com/Agro-iot/iot2tangle.ayni/tree/main/esp32-http-sender)
 7. Setup the Ayni Client (Streams-Subscriber) for remote reading from the tangle.
