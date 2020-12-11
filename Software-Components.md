@@ -30,4 +30,8 @@ The [Streams Subscriber](https://github.com/iot2tangle/Example-streams-subscribe
 Install the [Git Client](https://git-scm.com/downloads) to download the code repositories.
 
 ## ESP-IDF Tools 
-Install [ESP-IDF Tools](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-get-prerequisites) to build and flash the ESP32.
+Install [ESP-IDF Tools](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-get-prerequisites) to build and flash the ESP32. Python will be within this installer. We recommend to follow the [Installing ESP-IDF video](https://drive.google.com/file/d/1slxFbef8wtGM_nq2mrVCpwE_VNmmqReG/view?usp=sharing)
+### Installing ESP-IDF Video Tips:
+1. Create a folder "esp" in C:/
+2. Create a subfolder "esp-idf" and "tools" within the folder esp
+2. Select the latest available ESP-IDF version
