@@ -26,3 +26,8 @@ This is the system that createsHere the [queries to create the dashboards](https
 ## IOT2Tangle Streams Subscriber
 The [Streams Subscriber](https://github.com/iot2tangle/Example-streams-subscriber) allows third parties to subscribe to sensor streams by given Channel IDs.
 
+## Git
+Install the [Git Client](https://git-scm.com/downloads) to download the code repositories.
+
+## ESP-IDF Tools 
+Install [ESP-IDF Tools](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-get-prerequisites) to build and flash the ESP32.
